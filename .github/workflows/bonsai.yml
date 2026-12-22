@@ -21,3 +21,20 @@ jobs:
         with:
           season: auto             # spring | summer | autumn | winter | auto (follow the calendar)
           commit-message: "chore(bonsai): tend the tree"
+
+      # Refreshes output/profile-stats.svg (languages, streaks, repos, stars, commits, PRs)
+      # from one GitHub GraphQL pass per year of history, then commits it when it changed.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Refresh the profile info box
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node scripts/profile-stats.mjs
+          node scripts/profile-stats.mjs --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/profile-stats.svg
+          git diff --cached --quiet || git commit -m "chore(profile): refresh the info box"
+          git push
