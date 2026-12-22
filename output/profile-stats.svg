@@ -13,22 +13,22 @@
   <text class="m s" x="132" y="58">Stars</text>
   <text class="t b n" x="132" y="82">35</text>
   <text class="m s" x="244" y="58">Commits</text>
-  <text class="t b n" x="244" y="82">3649</text>
+  <text class="t b n" x="244" y="82">3676</text>
   <text class="m s" x="356" y="58">PRs</text>
-  <text class="t b n" x="356" y="82">702</text>
+  <text class="t b n" x="356" y="82">707</text>
   <text class="m s" x="20" y="108">Languages (share of public repo bytes)</text>
   <text class="t sm" x="20" y="130">JavaScript</text>
   <rect x="110" y="122" width="92" height="8" rx="2" fill="#f1e05a"/>
-  <text class="m sm" x="208" y="130">44%</text>
+  <text class="m sm" x="208" y="130">43.9%</text>
   <text class="t sm" x="20" y="143">Python</text>
   <rect x="110" y="135" width="36" height="8" rx="2" fill="#3572A5"/>
-  <text class="m sm" x="152" y="143">17.2%</text>
+  <text class="m sm" x="152" y="143">17.3%</text>
   <text class="t sm" x="20" y="156">TypeScript</text>
   <rect x="110" y="148" width="29" height="8" rx="2" fill="#3178c6"/>
   <text class="m sm" x="145" y="156">13.6%</text>
   <text class="t sm" x="20" y="169">PLpgSQL</text>
   <rect x="110" y="161" width="23" height="8" rx="2" fill="#336790"/>
-  <text class="m sm" x="139" y="169">11.1%</text>
+  <text class="m sm" x="139" y="169">11%</text>
   <text class="t sm" x="20" y="182">Kotlin</text>
   <rect x="110" y="174" width="20" height="8" rx="2" fill="#A97BFF"/>
   <text class="m sm" x="136" y="182">9.6%</text>
