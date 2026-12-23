@@ -7,33 +7,33 @@
   <rect class="bg" x="0.5" y="0.5" width="479" height="201" rx="8" class="bg"/>
   <rect class="bd" x="0.5" y="0.5" width="479" height="201" rx="8" fill="none"/>
   <text class="t b h" x="20" y="30">seven-lynx</text>
-  <text class="m s" x="460" y="30" text-anchor="end">updated 2026-12-22</text>
+  <text class="m s" x="460" y="30" text-anchor="end">updated 2026-12-23</text>
   <text class="m s" x="20" y="58">Repos</text>
-  <text class="t b n" x="20" y="82">10</text>
+  <text class="t b n" x="20" y="82">11</text>
   <text class="m s" x="132" y="58">Stars</text>
-  <text class="t b n" x="132" y="82">35</text>
+  <text class="t b n" x="132" y="82">42</text>
   <text class="m s" x="244" y="58">Commits</text>
-  <text class="t b n" x="244" y="82">3676</text>
+  <text class="t b n" x="244" y="82">3812</text>
   <text class="m s" x="356" y="58">PRs</text>
-  <text class="t b n" x="356" y="82">707</text>
+  <text class="t b n" x="356" y="82">801</text>
   <text class="m s" x="20" y="108">Languages (share of public repo bytes)</text>
   <text class="t sm" x="20" y="130">JavaScript</text>
-  <rect x="110" y="122" width="92" height="8" rx="2" fill="#f1e05a"/>
-  <text class="m sm" x="208" y="130">43.9%</text>
+  <rect x="110" y="122" width="95" height="8" rx="2" fill="#f1e05a"/>
+  <text class="m sm" x="211" y="130">45.4%</text>
   <text class="t sm" x="20" y="143">Python</text>
-  <rect x="110" y="135" width="36" height="8" rx="2" fill="#3572A5"/>
-  <text class="m sm" x="152" y="143">17.3%</text>
+  <rect x="110" y="135" width="35" height="8" rx="2" fill="#3572A5"/>
+  <text class="m sm" x="151" y="143">16.5%</text>
   <text class="t sm" x="20" y="156">TypeScript</text>
-  <rect x="110" y="148" width="29" height="8" rx="2" fill="#3178c6"/>
-  <text class="m sm" x="145" y="156">13.6%</text>
+  <rect x="110" y="148" width="30" height="8" rx="2" fill="#3178c6"/>
+  <text class="m sm" x="146" y="156">14.4%</text>
   <text class="t sm" x="20" y="169">PLpgSQL</text>
-  <rect x="110" y="161" width="23" height="8" rx="2" fill="#336790"/>
-  <text class="m sm" x="139" y="169">11%</text>
+  <rect x="110" y="161" width="22" height="8" rx="2" fill="#336790"/>
+  <text class="m sm" x="138" y="169">10.3%</text>
   <text class="t sm" x="20" y="182">Kotlin</text>
-  <rect x="110" y="174" width="20" height="8" rx="2" fill="#A97BFF"/>
-  <text class="m sm" x="136" y="182">9.6%</text>
+  <rect x="110" y="174" width="19" height="8" rx="2" fill="#A97BFF"/>
+  <text class="m sm" x="135" y="182">9%</text>
   <text class="m s" x="360" y="122">Streak</text>
-  <text class="t sm" x="360" y="138">current 57 d</text>
-  <text class="t sm" x="360" y="152">longest 57 d</text>
+  <text class="t sm" x="360" y="138">current 58 d</text>
+  <text class="t sm" x="360" y="152">longest 58 d</text>
   <text class="m sm" x="360" y="166">14 languages</text>
 </svg>
