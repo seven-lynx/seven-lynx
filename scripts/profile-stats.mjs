@@ -124,7 +124,7 @@ function render(s) {
   lines.push(`    .t{fill:#c9d1d9;font-family:Segoe UI,Helvetica,Arial,sans-serif}.m{fill:#8b949e;font-family:Segoe UI,Helvetica,Arial,sans-serif}`);
   lines.push(`    .b{font-weight:600}.s{font-size:12px}.n{font-size:20px}.h{font-size:16px}.sm{font-size:10px}`);
   lines.push(`  </style>`);
-  lines.push(`  <rect class="bg" x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="8" class="bg"/>`);
+  lines.push(`  <rect class="bg" x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="8"/>`);
   lines.push(`  <rect class="bd" x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="8" fill="none"/>`);
   lines.push(`  <text class="t b h" x="20" y="30">${escapeXml(LOGIN)}</text>`);
   lines.push(`  <text class="m s" x="${W - 20}" y="30" text-anchor="end">updated ${s.today}</text>`);
