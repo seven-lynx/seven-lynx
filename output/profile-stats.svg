@@ -7,22 +7,22 @@
   <rect class="bg" x="0.5" y="0.5" width="479" height="201" rx="8"/>
   <rect class="bd" x="0.5" y="0.5" width="479" height="201" rx="8" fill="none"/>
   <text class="t b h" x="20" y="30">seven-lynx</text>
-  <text class="m s" x="460" y="30" text-anchor="end">updated 2027-01-01</text>
+  <text class="m s" x="460" y="30" text-anchor="end">updated 2027-01-02</text>
   <text class="m s" x="20" y="58">Repos</text>
   <text class="t b n" x="20" y="82">11</text>
   <text class="m s" x="132" y="58">Stars</text>
   <text class="t b n" x="132" y="82">43</text>
   <text class="m s" x="244" y="58">Commits</text>
-  <text class="t b n" x="244" y="82">4284</text>
+  <text class="t b n" x="244" y="82">4330</text>
   <text class="m s" x="356" y="58">PRs</text>
-  <text class="t b n" x="356" y="82">1192</text>
+  <text class="t b n" x="356" y="82">1221</text>
   <text class="m s" x="20" y="108">Languages (share of public repo bytes)</text>
   <text class="t sm" x="20" y="130">JavaScript</text>
   <rect x="110" y="122" width="103" height="8" rx="2" fill="#f1e05a"/>
-  <text class="m sm" x="219" y="130">49.1%</text>
+  <text class="m sm" x="219" y="130">49.2%</text>
   <text class="t sm" x="20" y="143">Python</text>
-  <rect x="110" y="135" width="32" height="8" rx="2" fill="#3572A5"/>
-  <text class="m sm" x="148" y="143">15.1%</text>
+  <rect x="110" y="135" width="31" height="8" rx="2" fill="#3572A5"/>
+  <text class="m sm" x="147" y="143">14.9%</text>
   <text class="t sm" x="20" y="156">TypeScript</text>
   <rect x="110" y="148" width="28" height="8" rx="2" fill="#3178c6"/>
   <text class="m sm" x="144" y="156">13.2%</text>
@@ -31,9 +31,9 @@
   <text class="m sm" x="135" y="169">9.2%</text>
   <text class="t sm" x="20" y="182">PLpgSQL</text>
   <rect x="110" y="174" width="19" height="8" rx="2" fill="#336790"/>
-  <text class="m sm" x="135" y="182">8.9%</text>
+  <text class="m sm" x="135" y="182">9%</text>
   <text class="m s" x="360" y="122">Streak</text>
-  <text class="t sm" x="360" y="138">current 68 d</text>
-  <text class="t sm" x="360" y="152">longest 68 d</text>
+  <text class="t sm" x="360" y="138">current 69 d</text>
+  <text class="t sm" x="360" y="152">longest 69 d</text>
   <text class="m sm" x="360" y="166">13 languages</text>
 </svg>
